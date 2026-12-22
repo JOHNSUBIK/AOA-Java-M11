@@ -18,8 +18,8 @@ An integer n is a power of two, if there exists an integer x such that n == 2x.
 ```java
 /*
 Program for Power of 2
-Developed by: Aishwarya V
-Register Number:  212223220003
+Developed by: John Paul J
+Register Number:  212223230093
 */
 import java.util.Scanner;
 
