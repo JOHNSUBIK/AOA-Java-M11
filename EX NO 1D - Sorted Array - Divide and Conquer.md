@@ -19,8 +19,8 @@ The overall run time complexity should be O(log (m+n)).
 ```java
 /*
 Program for Sorted Array using Divide and Conquer
-Developed by: Aishwarya V
-Register Number: 212223220003
+Developed by: John Paul J
+Register Number: 212223230093
 */
 
 import java.util.Scanner;
