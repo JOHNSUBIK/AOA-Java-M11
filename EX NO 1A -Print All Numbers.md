@@ -18,8 +18,8 @@ To Write a Java program that takes an integer input N from the user and prints a
 /*
 Program to implement Reverse a String
 Program to print all the numbers from 1 to N
-Developed by: Aishwarya V
-Register Number: 212223220003
+Developed by: John Paul J
+Register Number: 212223230093
 */
 
 import java.util.*;
